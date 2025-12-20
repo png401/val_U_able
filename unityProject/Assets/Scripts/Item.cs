@@ -17,10 +17,10 @@ public class Item : MonoBehaviour
         // 맵에서 제거
         Destroy(gameObject);
     }
-    /*
+    
     [Header("Item Data")]
     public ItemData data;
-    */
+    
     private void Reset()
     {
         // 아이템은 보통 Trigger
