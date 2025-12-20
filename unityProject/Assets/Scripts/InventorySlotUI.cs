@@ -5,29 +5,24 @@ using UnityEngine.UI;
 
 public class InventorySlotUI : MonoBehaviour
 {
-    [Header("Assign")]
-    public Image itemIcon;   // 슬롯 안의 아이콘 Image
+    [Header("UI")]
+    public Image iconImage;          // 아이콘 표시
+    //public TMP_Text countText;       // 개수 표시(없으면 null로 둬도 됨)
+    public Text countText;
 
-    public void SetEmpty()
+    public void Set(ItemData data, int count = 1)
     {
-        itemIcon.enabled = false;
-        itemIcon.sprite = null;
-    }
+        if (data == null)
+        {
+            iconImage.enabled = false;
+            if (countText != null) countText.text = "";
+            return;
+        }
 
-    public void SetItem(Sprite icon)
-    {
-        itemIcon.enabled = true;
-        itemIcon.sprite = icon;
-        itemIcon.preserveAspect = true;
-    }
+        iconImage.sprite = data.icon;     // ItemData에 icon 필드가 있어야 함
+        iconImage.enabled = true;
 
-    public void Clear()
-    {
-        SetEmpty();
-    }
-
-    public void SetIcon(Sprite icon)
-    {
-        SetItem(icon);
+        if (countText != null)
+            countText.text = (count > 1) ? count.ToString() : "";
     }
 }

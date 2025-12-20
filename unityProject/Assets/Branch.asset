@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Branch
   m_EditorClassIdentifier: 
   itemName: branch
-  icon: {fileID: -1485411085, guid: abd804d93033c1643b0e141dcc6a8072, type: 3}
+  icon: {fileID: 21300000, guid: c59d64cbe5f7d1948ada42b9dc5ca31e, type: 3}

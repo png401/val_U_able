@@ -66,7 +66,7 @@ public class Player : MonoBehaviour
         groundedOnGround = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundOnlyMask);
         bool platformUnder = IsPlatformUnderFeet();
 
-Debug.Log($"groundedOnGround={groundedOnGround}, platformUnder={platformUnder}, ignorePlatform={ignorePlatform}, vy={rb.velocity.y}");
+//Debug.Log($"groundedOnGround={groundedOnGround}, platformUnder={platformUnder}, ignorePlatform={ignorePlatform}, vy={rb.velocity.y}");
 
     }
 
