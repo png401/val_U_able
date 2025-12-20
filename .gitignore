@@ -97,3 +97,16 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# If Unity project is inside a subfolder
+unityProject/[Ll]ibrary/
+unityProject/[Tt]emp/
+unityProject/[Oo]bj/
+unityProject/[Ll]ogs/
+unityProject/[Uu]ser[Ss]ettings/
+unityProject/.vs/
+unityProject/.idea/
+unityProject/.vscode/
+unityProject/*.csproj
+unityProject/*.sln
+
